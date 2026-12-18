@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sky Candle & Goal Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stars"></div>
+  <main class="container">
+    <header>
+      <span class="badge">🕯️ Sky: Children of the Light</span>
+      <h1>Candle Goal Planner</h1>
+      <p>Calculate when you'll afford your next Traveling Spirit or Event cosmetic.</p>
+    </header>
+
+    <section class="card">
+      <div class="grid">
+        <div class="field">
+          <label for="current">Current Candles</label>
+          <input type="number" id="current" min="0" value="45" />
+        </div>
+        <div class="field">
+          <label for="goal">Target Candles</label>
+          <input type="number" id="goal" min="1" value="200" />
+        </div>
+        <div class="field">
+          <label for="daily">Daily Farm Rate</label>
+          <select id="daily">
+            <option value="10">10 / day (Casual — ~15 mins)</option>
+            <option value="15" selected>15 / day (2 Chevrons — ~30 mins)</option>
+            <option value="20">20 / day (Grey Candle — ~1 hr)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="progress-wrapper">
+        <div class="progress-header">
+          <span>Progress</span>
+          <span id="percent-text">0%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="results" id="results"></div>
+    </section>
+
+    <section class="card tips">
+      <h2>⚡ Quick Wax Routine</h2>
+      <div class="routine-list">
+        <label class="check-item"><input type="checkbox" /> <span>Polluted Geyser (~350–500 light)</span></label>
+        <label class="check-item"><input type="checkbox" /> <span>Grandma's Dinner (~1,000 light)</span></label>
+        <label class="check-item"><input type="checkbox" /> <span>Daily Treasure Cake Realm (~400 light)</span></label>
+        <label class="check-item"><input type="checkbox" /> <span>Event Social Light / Idle Area (~250 light)</span></label>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
